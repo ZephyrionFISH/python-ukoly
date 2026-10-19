@@ -1,4 +1,3 @@
-
 print("==================================")
 
 cislo = float(input("Zadejte číslo: "))

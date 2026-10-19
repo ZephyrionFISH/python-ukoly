@@ -1,4 +1,3 @@
-
 print("dobrý den")
 print()
 
